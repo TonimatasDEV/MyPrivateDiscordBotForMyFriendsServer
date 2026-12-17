@@ -35,7 +35,7 @@ dependencies {
     // https://github.com/MinnDevelopment/jdave/releases
     implementation("club.minnced:jdave-api:0.1.9")
     implementation("club.minnced:jdave-native-linux-x86-64:0.1.8")
-    implementation("club.minnced:jdave-native-linux-aarch64:0.1.8")
+    implementation("club.minnced:jdave-native-linux-aarch64:0.1.9")
     implementation("club.minnced:jdave-native-win-x86-64:0.1.9")
     implementation("club.minnced:jdave-native-darwin:0.1.8")
 }
