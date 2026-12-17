@@ -33,7 +33,7 @@ dependencies {
     // https://github.com/lavalink-devs/youtube-source/releases
     implementation("com.github.topi314.lavasrc:lavasrc-plugin:4.8.3")
     // https://github.com/MinnDevelopment/jdave/releases
-    implementation("club.minnced:jdave-api:0.1.8")
+    implementation("club.minnced:jdave-api:0.1.9")
     implementation("club.minnced:jdave-native-linux-x86-64:0.1.8")
     implementation("club.minnced:jdave-native-linux-aarch64:0.1.8")
     implementation("club.minnced:jdave-native-win-x86-64:0.1.8")
