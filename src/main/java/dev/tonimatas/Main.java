@@ -33,6 +33,7 @@ public class Main {
                 .setMemberCachePolicy(MemberCachePolicy.ALL)
                 .setAudioModuleConfig(new AudioModuleConfig().withDaveSessionFactory(new JDaveSessionFactory()))
                 .enableCache(List.of(CacheFlag.values()))
+                .setActivity(Activity.competing("JJK"))
                 .setAutoReconnect(true)
                 .build();
         
@@ -71,7 +72,6 @@ public class Main {
                 new CoinFlipListener()
         );
 
-        jda.getPresence().setActivity(Activity.of(Activity.ActivityType.WATCHING, "The Guild"));
         jda.awaitReady();
 
         addStopHook(jda);
