@@ -26,7 +26,7 @@ dependencies {
     // https://github.com/google/gson/releases
     implementation("com.google.code.gson:gson:2.15.0")
     // https://github.com/Revxrsal/Lamp/releases
-    implementation("io.github.revxrsal:lamp.common:4.0.1")
+    implementation("io.github.revxrsal:lamp.common:4.0.2")
     implementation("io.github.revxrsal:lamp.jda:4.0.1")
     // https://github.com/lavalink-devs/lavaplayer/releases
     implementation("dev.arbjerg:lavaplayer:2.2.7")
